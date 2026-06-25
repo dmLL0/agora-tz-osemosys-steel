@@ -1,0 +1,17 @@
+name: tz-osemosys
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+    - tz-osemosys
+    - pandas
+    - numpy
+    - jupyter
+    - matplotlib
+    - pyyaml
+    - highspy
+    - "pydantic<2.13"
+    - "xarray<2025.1"

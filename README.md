@@ -33,14 +33,19 @@ TZ-OSeMOSYS-STEEL is a modeling framework for optimizing steelmaking pathways in
    git clone https://github.com/transition-zero/tz-osemosys-steel.git
    cd tz-osemosys-steel
    ```
+2. **Create and activate a conda environment:**
+   ```sh
+   conda env create -f environment.yaml
+   conda activate tz-osemosys 
+   ```
 
-2. **(Optional) Create and activate a virtual environment:**
+3. **(Optional) Or create and activate a virtual environment:**
    ```sh
    python -m venv steel-demo
    source steel-demo/bin/activate  # On Windows: steel-demo\Scripts\activate
    ```
 
-3. **Install dependencies:**
+4. **If virtaul environment, install dependencies:**
    ```sh
    pip install tz-osemosys pandas numpy jupyter matplotlib pyyaml highspy
    ```
