@@ -71,6 +71,15 @@ These notebooks guide you through data preparation, scenario setup, and model ex
 
 Edit or add scenario YAML files in `config/japan/` as needed. Each scenario folder (e.g., `high-lc`, `medium-nz-scope3`) contains a `description.yaml` file describing the scenario.
 
+Convert yaml files to csv, and vice versa, using:
+```sh
+python yaml_to_csv.py --config-dir vietnam --output-dir vietnam/csv_output
+```
+
+```sh
+python csv_to_yaml.py --csv-dir vietnam/csv_output --output-dir config_rebuilt/vietnam
+```
+
 ### 4. Analyze Results
 
 Model outputs and processed data are saved as CSV files in the root directory. Use the provided notebooks to visualize and analyze results.
